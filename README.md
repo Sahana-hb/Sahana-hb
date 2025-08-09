@@ -1,16 +1,15 @@
-## Hi there 👋
+👋 Hi, I’m Sahana HB
 
-<!--
-**Sahana-hb/Sahana-hb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 Security Engineer| Application & AWS Security| OWASP Top 10| Threat Modeling
+🔍 Passionate about secure system design, secure code review, and real-world vulnerability analysis.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛡️ Skills & Focus Areas
+- Application Security: Secure code review, OWASP Top 10, STRIDE, MITRE ATT&CK  
+- Cloud Security: AWS security best practices, IAM, VPC, WAF, KMS  
+- Incident Response: Threat detection, investigation, and mitigation  
+- Secure Design: Reviewing architecture diagrams for vulnerabilities  
+- Vulnerability Testing: SQL Injection, XSS, SSRF, Security Misconfigurations
+
+---
